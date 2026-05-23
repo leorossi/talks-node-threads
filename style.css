@@ -1,0 +1,14 @@
+.slidev-layout table {
+  font-size: 0.8em;
+}
+
+.slidev-layout table th,
+.slidev-layout table td {
+  padding: 0.25rem 0.6rem;
+}
+
+.slidev-layout ul,
+.slidev-layout ol {
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
+}
